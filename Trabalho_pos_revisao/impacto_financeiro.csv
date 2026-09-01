@@ -1,0 +1,9 @@
+﻿Métrica Financeira,Valor (R$),Descrição
+Custo de Construção (CAPEX Inicial),"R$ 380,000.00",Squad 4 meses (R$ 320k) + Cloud Setup (R$ 35k) + Integração ERP (R$ 25k)
+Custo de Sustentação Anual (OPEX),"R$ 138,000.00","R$ 11.500/mês (Cloud Batch R$ 3,5k + MLOps R$ 6,5k + Ferramentas R$ 1,5k)"
+Benefício Anual Bruto (Economia Suprimentos),"R$ 3,190,000.00","Redução de perdas de R$ 6,29M (Baseline) para R$ 3,10M (Two-Stage)"
+Retorno Líquido no Ano 1,"R$ 2,672,000.00",Economia Bruta deduzidos CAPEX e OPEX do primeiro ano
+Retorno Líquido Anual (Anos 2 a 5),"R$ 3,052,000.00",Economia recorrente anual líquida de custos de sustentação
+ROI no Ano 1 (%),515.8%,Retorno Líquido sobre Investimento Total do Ano 1 (CAPEX + OPEX)
+Payback Simples (Tempo de Retorno),1.5 meses (~45 dias),Recuperação total do capital investido na 7ª semana de operação
+VPL (Valor Presente Líquido em 5 Anos),"R$ 10,621,776.97",Fluxo de caixa descontado a taxa de 12% a.a.
